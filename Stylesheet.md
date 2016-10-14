@@ -65,7 +65,7 @@ This document is a list of code conventions to be used at AgeOfInternet project.
 
 ```
 
-**1.6** Use meaningful names to naming attributes. Abbreviations should not be used.
+**1.6** Use meaningful names to naming attributes,methods,parameters,variables and exceptions. Abbreviations should not be used.
 
 ``` Java
 
